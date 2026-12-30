@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Builds & caches
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+EOF
